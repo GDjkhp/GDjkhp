@@ -38,6 +38,7 @@ jobs:
           plugin_music_top_type: tracks
           plugin_music_user: GDjkhp
           plugin_music_token: ${{ secrets.LASTFM_TOKEN }}
+          plugin_music_proxy: ${{ secrets.LASTFM_PROXY }}
 
       # the action writes its render to /metrics_renders when output_action is none
       - name: collect github-metrics-lastfm.svg

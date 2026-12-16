@@ -80,6 +80,7 @@ jobs:
           plugin_music_top_type: tracks
           plugin_music_user: GDjkhp
           plugin_music_token: ${{ secrets.LASTFM_TOKEN }}
+          plugin_music_proxy: ${{ secrets.LASTFM_PROXY }}
 
           plugin_anilist: yes
           plugin_anilist_limit: 1000
